@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    text-align: center;
+}
+
+header {
+    background-color: #173b70;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    background: white;
+    margin: 40px auto;
+    padding: 40px;
+    max-width: 700px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #173b70;
+    color: white;
+    padding: 15px;
+}
